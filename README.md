@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Animated Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Yashraj%20Jangra&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Builder%20%7C%20Always%20Learning&descSize=18&descAlignY=60&descColor=cccccc" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Yashraj%20Jangra&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Open%20Source%20Contributor&descSize=18&descAlignY=60&descColor=cccccc" />
 
 
 <br/>
@@ -26,12 +26,25 @@ const yashraj = {
   name:       "Yashraj Jangra",
   location:   "India 🇮🇳",
   education:  "B.E. @ Chandigarh University",
-  role:       "Full Stack Developer",
-  focus:      ["Web Development", "AI/ML", "Cybersecurity"],
-  currently:  "Building scalable apps & learning something new every day",
+  role:       "Full Stack Developer & Open Source Contributor",
+  focus:      ["Full Stack Systems", "AI/ML & Agents", "Cloud-Native Security"],
+  currently:  "Building VaultR & SplitIt, and contributing to CNCF & LFDT open source",
   funFact:    "I debug with console.log and I'm not ashamed 😄",
 };
 ```
+
+<br/>
+
+---
+
+## 🌍 Open Source Contributions
+
+| Project | Ecosystem / Stack | Highlights |
+|---|---|---|
+| [**kubescape/kubescape**](https://github.com/kubescape/kubescape) | CNCF Incubating · Go | Suppressed redundant CLI usage output when `--fail-on-new` fails ([PR #3756](https://github.com/kubescape/kubescape/pull/3756), [Issue #3755](https://github.com/kubescape/kubescape/issues/3755)) |
+| [**hiero-ledger/hiero-sdk-python**](https://github.com/hiero-ledger/hiero-sdk-python) | Linux Foundation Decentralized Trust · Python | Fixed approved vs. standard token transfer merging ([PR #2655](https://github.com/hiero-ledger/hiero-sdk-python/pull/2655)), migrated E2E transfer tests to shared `env` fixture ([PR #2576](https://github.com/hiero-ledger/hiero-sdk-python/pull/2576)), updated GFI bot cap ([PR #2570](https://github.com/hiero-ledger/hiero-sdk-python/pull/2570)) |
+| [**AnthropicBots/hiero-bot-py**](https://github.com/AnthropicBots/hiero-bot-py) | OSS Automation · Python | Built multi-tenant architecture, production readiness & UI overhaul ([PR #62](https://github.com/AnthropicBots/hiero-bot-py/pull/62)) |
+| [**Environment & Animal Safety Hub**](https://github.com/Jagrati3/Environment_Animal_Safety_Hub) | Community · JavaScript | Added pause/resume gameplay state and fixed Express request logger middleware order ([PR #1715](https://github.com/Jagrati3/Environment_Animal_Safety_Hub/pull/1715), [PR #1641](https://github.com/Jagrati3/Environment_Animal_Safety_Hub/pull/1641)) |
 
 <br/>
 
@@ -43,9 +56,10 @@ const yashraj = {
 
 **Languages**
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 
 **Frontend**
@@ -71,34 +85,63 @@ const yashraj = {
 
 ---
 
-## 🚀 Projects
+## 🚀 Featured Projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>💰 <a href="https://github.com/Yashraj-Jangra/SplitIt-SplitWise_Clone">SplitIt</a></h3>
-      <p>Full-stack Splitwise clone — split bills, track expenses, and settle debts with friends. Live in production.</p>
+      <h3>🔐 <a href="https://github.com/Yashraj-Jangra/vaultr">VaultR</a></h3>
+      <p>Zero-knowledge password & secrets manager with client-side AES-256-GCM encryption across Web, Browser Extension, and Mobile.</p>
       <p>
-        <img src="https://img.shields.io/badge/Next.js-000?style=flat-square&logo=next.js" />
         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
         <img src="https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white" />
-      </p>
-      <p>
-        <a href="https://github.com/Yashraj-Jangra/SplitIt-SplitWise_Clone"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github" /></a>
-        <a href="https://split.cvweb.qzz.io"><img src="https://img.shields.io/badge/Live%20Demo-7c3aed?style=flat-square&logo=vercel&logoColor=white" /></a>
-        <img src="https://img.shields.io/github/stars/Yashraj-Jangra/SplitIt-SplitWise_Clone?style=flat-square&color=a78bfa" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🔐 <a href="https://github.com/Yashraj-Jangra/vaultr">Vaultr</a></h3>
-      <p>A secure credential & secret vault built with TypeScript. Store, manage, and access secrets safely.</p>
-      <p>
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" />
       </p>
       <p>
         <a href="https://github.com/Yashraj-Jangra/vaultr"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github" /></a>
         <img src="https://img.shields.io/github/stars/Yashraj-Jangra/vaultr?style=flat-square&color=a78bfa" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>💸 <a href="https://github.com/Yashraj-Jangra/SplitIt-Web">SplitIt</a></h3>
+      <p>Full-stack expense splitting & budgeting platform built on Next.js 15, Oracle Autonomous DB, Better Auth, and <a href="https://github.com/Yashraj-Jangra/SplitIt-Mobile">Expo Mobile</a>.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Next.js-000?style=flat-square&logo=next.js" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+        <img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white" />
+      </p>
+      <p>
+        <a href="https://github.com/Yashraj-Jangra/SplitIt-Web"><img src="https://img.shields.io/badge/Web-181717?style=flat-square&logo=github" /></a>
+        <a href="https://github.com/Yashraj-Jangra/SplitIt-Mobile"><img src="https://img.shields.io/badge/Mobile-181717?style=flat-square&logo=github" /></a>
+        <a href="https://split.cvweb.qzz.io"><img src="https://img.shields.io/badge/Live%20Demo-7c3aed?style=flat-square&logo=vercel&logoColor=white" /></a>
+        <img src="https://img.shields.io/github/stars/Yashraj-Jangra/SplitIt-Web?style=flat-square&color=a78bfa" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧠 <a href="https://github.com/Yashraj-Jangra/MindSpace-intelligent-knowledge-workspace">MindSpace</a></h3>
+      <p>Self-hosted, AI-augmented knowledge workspace built with Next.js, strict TypeScript, and PostgreSQL + pgvector.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Next.js-000?style=flat-square&logo=next.js" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+        <img src="https://img.shields.io/badge/pgvector-336791?style=flat-square&logo=postgresql&logoColor=white" />
+      </p>
+      <p>
+        <a href="https://github.com/Yashraj-Jangra/MindSpace-intelligent-knowledge-workspace"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github" /></a>
+        <img src="https://img.shields.io/github/stars/Yashraj-Jangra/MindSpace-intelligent-knowledge-workspace?style=flat-square&color=a78bfa" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🪪 <a href="https://github.com/Yashraj-Jangra/LakeAuth---Offline-Face---Liveness-Core">LakeAuth</a></h3>
+      <p>Offline face recognition + liveness detection core. Runs fully on-device — no cloud, no internet required.</p>
+      <p>
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+        <img src="https://img.shields.io/badge/Face--API.js-a78bfa?style=flat-square" />
+      </p>
+      <p>
+        <a href="https://github.com/Yashraj-Jangra/LakeAuth---Offline-Face---Liveness-Core"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github" /></a>
+        <img src="https://img.shields.io/github/stars/Yashraj-Jangra/LakeAuth---Offline-Face---Liveness-Core?style=flat-square&color=a78bfa" />
       </p>
     </td>
   </tr>
@@ -114,59 +157,6 @@ const yashraj = {
       <p>
         <a href="https://github.com/Yashraj-Jangra/Malware-Detection-Using-AI-ML"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github" /></a>
         <img src="https://img.shields.io/github/stars/Yashraj-Jangra/Malware-Detection-Using-AI-ML?style=flat-square&color=a78bfa" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>♻️ <a href="https://github.com/Yashraj-Jangra/waste-segregation-project">Waste Segregation AI</a></h3>
-      <p>Computer vision model that classifies waste into categories for automated segregation. Built with deep learning.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-        <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" />
-        <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" />
-      </p>
-      <p>
-        <a href="https://github.com/Yashraj-Jangra/waste-segregation-project"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github" /></a>
-        <img src="https://img.shields.io/github/stars/Yashraj-Jangra/waste-segregation-project?style=flat-square&color=a78bfa" />
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🧠 <a href="https://github.com/Yashraj-Jangra/LakeAuth---Offline-Face---Liveness-Core">LakeAuth</a></h3>
-      <p>Offline face recognition + liveness detection core. Runs fully on-device — no cloud, no internet required.</p>
-      <p>
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-        <img src="https://img.shields.io/badge/Face--API.js-a78bfa?style=flat-square" />
-      </p>
-      <p>
-        <a href="https://github.com/Yashraj-Jangra/LakeAuth---Offline-Face---Liveness-Core"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github" /></a>
-        <img src="https://img.shields.io/github/stars/Yashraj-Jangra/LakeAuth---Offline-Face---Liveness-Core?style=flat-square&color=a78bfa" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>📊 <a href="https://github.com/Yashraj-Jangra/data_visualizer">Data Visualizer</a></h3>
-      <p>Interactive data visualization tool with both web and console interfaces. Upload CSVs and explore instantly.</p>
-      <p>
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-        <img src="https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&logo=chart.js&logoColor=white" />
-      </p>
-      <p>
-        <a href="https://github.com/Yashraj-Jangra/data_visualizer"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github" /></a>
-        <img src="https://img.shields.io/github/stars/Yashraj-Jangra/data_visualizer?style=flat-square&color=a78bfa" />
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>👁️ <a href="https://github.com/Yashraj-Jangra/Face-Recognition-System">Face Recognition System</a></h3>
-      <p>Real-time face detection and recognition system. Identify and track faces from webcam or image input.</p>
-      <p>
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-        <img src="https://img.shields.io/badge/TensorFlow.js-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" />
-      </p>
-      <p>
-        <a href="https://github.com/Yashraj-Jangra/Face-Recognition-System"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github" /></a>
-        <img src="https://img.shields.io/github/stars/Yashraj-Jangra/Face-Recognition-System?style=flat-square&color=a78bfa" />
       </p>
     </td>
     <td width="50%" valign="top">
@@ -254,4 +244,3 @@ const yashraj = {
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" />
 
 </div>
-
